@@ -1,0 +1,12 @@
+.demo{
+    /* display:none; */
+    justify-content: center;
+    align-items: center;
+    width:200px;
+    height: 200px;
+    background-color: blueviolet;
+}
+@media(max-width:500px)
+{
+
+}

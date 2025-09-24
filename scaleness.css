@@ -1,0 +1,15 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items:center ;
+}
+.demo{
+  width:200px;
+  height:200px;
+  background-color: black;
+  /* transform:scaleX(); */
+  /* transform:scaleY(2); */
+}
+.demo:hover{
+    transform:scale(1.6);
+}

@@ -1,0 +1,6 @@
+.first{
+    width:350px;
+    height:350px;
+    /* background-image: radial-gradient(red,blue 60%,green 45%); */
+     background-image: repeating-radial-gradient(red 5%,blue 10%,green 15%);
+}

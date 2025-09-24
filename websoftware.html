@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WEB SOFTWARE DEVELOPERS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 16px;
+      background-color: rgb(243, 235, 235);
+      border-bottom: 1px solid #ccc;
+    }
+    .topbar .logo {
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      color: #0a69c9;
+    }
+    .img-logo {
+      width: 20px;
+      margin-right: 8px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #4b0082;
+      color: white;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .options {
+      font-size: 28px;
+      cursor: pointer;
+    }
+    .container {
+      max-width: 1500px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 20px;
+      background-color: #4b0082;
+      color: white;
+      flex-wrap: nowrap;
+      gap: 40px;
+    }
+    .text {
+      flex: 1;
+      min-width: 300px;
+    }
+    .text h1 {
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+    .text p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .text a {
+      color: #00f0ff;
+    }
+    .readmore-btn {
+      display: inline-block;
+      background-color: #00f0ff;
+      color: white;
+      font-weight: bold;
+      padding: 12px 28px;
+      border: none;
+      text-decoration: none;
+      border-radius: 999px;
+      font-size: 16px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    .readmore-btn:hover {
+      background-color: #25c8bd;
+    }
+    .image-sec {
+      flex: 1;
+      min-width: 300px;
+      display: flex;
+      justify-content: center;
+    }
+    .image-sec img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      display: block;
+    }
+    .section {
+      background-color: white;
+      color: #222;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .section h1 {
+      font-size: 32px;
+      color: #4b0082;
+      margin-bottom: 10px;
+    }
+    .section p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 40px;
+    }
+    .features-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+      flex-wrap: nowrap;
+    }
+    .left-image {
+      flex: 1;
+      min-width: 300px;
+    }
+    .left-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .features-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      min-width: 300px;
+    }
+    .features-box {
+      color: white;
+      padding: 30px 20px;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.3s;
+    }
+    .features-box:hover {
+      transform: translateY(-5px);
+    }
+    .features-box:nth-child(1) {
+      background-color: #4fc3f7;
+    }
+    .features-box:nth-child(2) {
+      background-color: #ba68c8;
+    }
+    .features-box:nth-child(3) {
+      background-color: #7e57c2;
+    }
+    .features-box:nth-child(4) {
+      background-color: #9575cd;
+    }
+    .feature-icon {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .feature-title {
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .data-section {
+      background-color: #4b0082;
+      color: white;
+      padding: 60px 20px;
+    }
+    .data-wrapper {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+    .data-image {
+      flex: 1;
+      min-width: 300px;
+      position: relative;
+    }
+    .data-image img {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+    }
+    .data-image h2 {
+      position: absolute;
+      top: 5%;
+      left: 5%;
+      margin: 0;
+      padding: 10px 20px;
+      background-color: rgba(0, 0, 0, 0.4);
+      color: #fff;
+      font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+      border-radius: 6px;
+      z-index: 10;
+    }
+    .data-content {
+      flex: 1;
+      min-width: 300px;
+    }
+    .data-feature {
+      margin-bottom: 30px;
+    }
+    .data-feature h3 {
+      font-size: 18px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .data-feature p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #ddd;
+      margin-bottom: 6px;
+    }
+    .data-feature a {
+      color: #fff;
+      text-decoration: underline;
+      font-size: 13px;
+    }
+    .it-solutions {
+      background-color: white;
+      padding: 80px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .it-text {
+      flex: 1;
+      min-width: 300px;
+    }
+    .it-text h2 {
+      font-size: 28px;
+      color: #00a8cc;
+      margin-bottom: 20px;
+    }
+    .it-text p {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 16px;
+    }
+    .it-text a {
+      color: #00a8cc;
+      text-decoration: underline;
+      font-size: 14px;
+    }
+    .learnmore-btn {
+      margin-top: 20px;
+      display: inline-block;
+      background-color: #00a8cc;
+      color: white;
+      font-weight: bold;
+      padding: 12px 24px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 15px;
+      transition: background-color 0.3s;
+    }
+    .learnmore-btn:hover {
+      background-color: #0089a5;
+    }
+    .it-image {
+      flex: 1;
+      min-width: 300px;
+      display: flex;
+      justify-content: center;
+    }
+    .it-image img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+    }
+    /* FUTURISTIC TECH SECTION */
+    .tech-section {
+      background-color: #390871;
+      padding: 60px 20px;
+      color: white;
+    }
+    .tech-container {
+      max-width: 1100px;
+      margin: auto;
+      position: relative;
+    }
+    .tech-img {
+      width: 100%;
+      display: block;
+      border-radius: 8px;
+    }
+    .tech-grid {
+      display:grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 20px;
+      column-gap: 100px;
+      justify-content: center;
+      margin-top: -100px;
+      position: relative;
+      z-index: 2;
+    }
+    .tech-box {
+      background-color: white;
+      color: #00a8cc;
+      padding: 20px;
+      border-radius: 8px;
+      width: 180px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .tech-box i {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+    .tech-box-title {
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .tech-credit {
+      font-size: 12px;
+      color: #ddd;
+      margin-top: 10px;
+      text-align: left;
+    }
+    .container-2 {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 20px;
+      background-color: #ffffff;
+      max-width: 1200px;
+      margin: 40px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      gap: 40px;    
+    }
+    .image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+      padding: 20px;
+    }
+    .image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .content {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+      text-align: left;
+    }
+    .content h1 {
+      font-size: 32px;
+      color: #00a8cc;
+      margin-bottom: 20px;
+    }
+    .content p {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+    .content small {
+      display: block;
+      font-size: 12px;
+      color: #888;
+      margin-top: 10px;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #00a8cc;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 25px;
+      transition: background-color 0.3s ease;
+    }
+    .button:hover {
+      background-color: #0089a5;
+    }
+
+    /* --- Web Analytics Overlay Section --- */
+    .wa-image-container {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      margin: 48px auto 0 auto;
+      min-height: 340px;
+      background: #3a006a;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+      justify-content: flex-start;
+    }
+    .wa-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      min-height: 340px;
+      object-fit: cover;
+    }
+    .wa-overlay-box {
+      position: absolute;
+      left: 32px;
+      bottom: 32px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 32px 28px 24px 28px;
+      max-width: 340px;
+      min-width: 240px;
+      z-index: 2;
+      color: #3a006a;
+      display: flex;
+      flex-direction: column;
+      box-shadow: none;
+    }
+    .wa-overlay-box h2 {
+      font-size: 2rem;
+      color: #3a006a;
+      margin-bottom: 14px;
+      font-weight: bold;
+    }
+    .wa-overlay-box p {
+      font-size: 1.05rem;
+      color: #444;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+    .wa-overlay-box small {
+      color: #888;
+      font-size: 0.92rem;
+    }
+    .wa-read-btn-row {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto 32px auto;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      padding-left: 32px;
+    }
+    .wa-read-btn {
+      background: #00cfff;
+      color: #fff;
+      font-weight: bold;
+      padding: 12px 32px;
+      border: none;
+      border-radius: 999px;
+      font-size: 1rem;
+      text-decoration: none;
+      margin-top: 18px;
+      margin-right: 12px;
+      transition: background 0.3s;
+      display: inline-block;
+    }
+    .wa-read-btn:hover {
+      background: #009bbd;
+    }
+    @media (max-width: 900px) {
+      .container, .features-container, .data-wrapper, .it-solutions, .container-2 {
+        flex-direction: column;
+        text-align: center;
+      }
+      .features-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .image,.content{
+        text-align: center;
+      }
+      .wa-image-container {
+        min-height: 220px;
+        max-width: 98%;
+      }
+      .wa-overlay-box {
+        max-width: 95%;
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        padding: 14px 8px 10px 8px;
+      }
+      .wa-img {
+        min-height: 180px;
+        max-height: 300px;
+      }
+      .wa-read-btn-row {
+        padding-left: 0;
+        justify-content: center;
+      }
+    }
+    @media (max-width: 600px) {
+      .wa-overlay-box h2 { font-size: 1.3rem; }
+      .wa-read-btn { padding: 10px 18px; font-size: 0.95rem; }
+    }
+    @media(max-width: 480px) {
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      .tech-box {
+        width: 100%;
+      }
+    }
+
+    /* --- Direct Involvement Section Styles --- */
+    .direct-involve-section {
+      max-width: 1100px;
+      margin: 60px auto 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      padding: 30px 0 30px 0;
+      background: #fff;
+    }
+    .direct-involve-left {
+      flex: 1.1;
+      min-width: 250px;
+      padding-left: 2vw;
+      padding-right: 2vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .direct-involve-left h2 {
+      font-size: 2rem;
+      font-weight: 400;
+      color: #222;
+      margin-bottom: 16px;
+      letter-spacing: 0.01em;
+    }
+    .di-underline {
+      width: 48px;
+      height: 4px;
+      background: #00cfff;
+      border-radius: 2px;
+      margin-top: 2px;
+      margin-bottom: 0;
+    }
+    .direct-involve-right {
+      flex: 1.7;
+      min-width: 270px;
+      padding-right: 2vw;
+      padding-left: 2vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .direct-involve-right .di-small {
+      color: #888;
+      font-size: 0.97rem;
+      margin-bottom: 18px;
+      margin-top: 0;
+    }
+    .direct-involve-right p {
+      color: #444;
+      font-size: 1rem;
+      margin-bottom: 18px;
+      margin-top: 0;
+      line-height: 1.6;
+    }
+    .di-learn-btn {
+      display: inline-block;
+      background: #00cfff;
+      color: #fff;
+      font-weight: bold;
+      padding: 10px 28px;
+      border: none;
+      border-radius: 999px;
+      font-size: 1rem;
+      text-decoration: none;
+      margin-top: 6px;
+      transition: background 0.3s;
+      letter-spacing: 0.05em;
+    }
+    .di-learn-btn:hover {
+      background: #009bbd;
+    }
+    @media (max-width: 900px) {
+      .direct-involve-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 0;
+      }
+      .direct-involve-left, .direct-involve-right {
+        padding-left: 4vw;
+        padding-right: 4vw;
+        min-width: 0;
+      }
+      .direct-involve-left {
+        margin-bottom: 18px;
+      }
+    }
+    @media (max-width: 600px) {
+      .direct-involve-left h2 { font-size: 1.2rem; }
+      .di-learn-btn { padding: 8px 18px; font-size: 0.95rem; }
+    }
+    .contact-section {
+  background-color: #3b0066; /* Dark Purple */
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.contact-container h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.contact-container p {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  font-size: 16px;
+}
+
+.contact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.contact-card {
+  background: white;
+  color: black;
+  border-radius: 8px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.contact-card .icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact-card h4 {
+  margin-bottom: 10px;
+}
+
+.contact-card a {
+  color: #3b0066;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+.footer {
+  background-color: #2f2f2f;  /* Dark Gray */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #00cfff;  /* Light Blue */
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="logo">
+      <img src="nicepage.png" class="img-logo" />Nice Page
+    </div>
+    <div class="close-btn">✕</div>
+  </div>
+  <header>
+    <div class="logo">logo</div>
+    <div class="options">☰</div>
+  </header>
+  <!-- Web Software Developers Section -->
+  <div class="container">
+    <div class="text">
+      <h1>Web Software<br />Developers</h1>
+      <p>Ut enim ad minim veniam, quis nostrud<br>exercitation ullamco laboris nisi ut aliquip ex<br>ea commodo consequat. Duis aute irure<br>dolor in reprehenderit in voluptate velit esse<br>cillum</p>
+      <p>Image from <a href="https://www.freepik.com">Freepik</a></p>
+      <a href="#" class="readmore-btn">Read More</a>
+    </div>
+    <div class="image-sec">
+      <img src="image1.png" alt="Web Dev Illustration" />
+    </div>
+  </div>
+  <!-- Key Features Section -->
+  <div class="section">
+    <h1>Key Features</h1>
+    <p>Sample text. Click to select the text box. Click again or double click to start editing the text.</p>
+    <div class="features-container">
+      <div class="left-image">
+        <img src="trail-1.jpg" alt="people working" />
+      </div>
+      <div class="features-grid">
+        <div class="features-box"><div class="feature-icon"><i class="fas fa-code"></i></div><div class="feature-title">Development</div></div>
+        <div class="features-box"><div class="feature-icon"><i class="fas fa-briefcase"></i></div><div class="feature-title">Top Skills</div></div>
+        <div class="features-box"><div class="feature-icon"><i class="fas fa-th-large"></i></div><div class="feature-title">Design</div></div>
+        <div class="features-box"><div class="feature-icon"><i class="fas fa-laptop-code"></i></div><div class="feature-title">Responsive</div></div>
+      </div>
+    </div>
+  </div>
+  <!-- Data Visualization Section -->
+  <div class="data-section">
+    <div class="data-wrapper">
+      <div class="data-image">
+        <img src="trail-2.jpg" alt="Data Visualization" />
+        <h2>Data Visualization</h2>
+      </div>
+      <div class="data-content">
+        <div class="data-feature">
+          <h3>01. Goals</h3>
+          <p>Sample text. Click to select the text box. Click again or double click to start editing the text.</p>
+          <a href="#">MORE</a>
+        </div>
+        <div class="data-feature">
+          <h3>02. Strategy</h3>
+          <p>Sample text. Click to select the text box. Click again or double click to start editing the text.</p>
+          <a href="#">MORE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- IT Solutions Section -->
+  <div class="it-solutions">
+    <div class="it-text">
+      <h2>IT solutions</h2>
+      <p>We collaborate with you to create new value through digital transformation. We have hundreds of specialists at your service.</p>
+      <p>Image from <a href="https://www.freepik.com">Freepik</a></p>
+      <a href="#" class="learnmore-btn">LEARN MORE</a>
+    </div>
+    <div class="it-image">
+      <img src="trail-3.jpg" alt="IT Solutions Illustration" />
+    </div>
+  </div>
+  <!-- FUTURISTIC TECH SECTION (New) -->
+  <div class="tech-section">
+    <div class="tech-container">
+      <img src="trail-4.jpg" class="tech-img" alt="Technology Image" />
+      <div class="tech-grid">
+        <div class="tech-box">
+          <i class="fas fa-laptop-code"></i>
+          <div class="tech-box-title">DEVELOPMENT</div>
+        </div>
+        <div class="tech-box">
+          <i class="fas fa-wifi"></i>
+          <div class="tech-box-title">5G NETWORK</div>
+        </div>
+        <div class="tech-box">
+          <i class="fas fa-robot"></i>
+          <div class="tech-box-title">AI PRODUCTS</div>
+        </div>
+        <div class="tech-box">
+          <i class="fas fa-cogs"></i>
+          <div class="tech-box-title">AUTOMATION</div>
+        </div>
+      </div>
+      <p class="tech-credit">Image from Freepik</p>
+    </div>
+  </div>
+  <!-- IT Solutions Section (Image Left, Text Right) -->
+  <div class="container-2">
+    <div class="image">
+      <img src="trail-5.jpg" alt="IT Solutions Graphic" />
+    </div>
+    <div class="content">
+      <h1>IT solutions</h1>
+      <p>We collaborate with you to create new value through digital transformation. We have hundreds of specialists at your service.</p>
+      <small>Image from Freepik</small>
+      <a href="#" class="button">LEARN MORE</a>
+    </div>
+  </div>
+  <!-- Web Analytics Overlay Section -->
+  <div class="wa-image-container">
+    <img src="trail-6.jpg" alt="Web Analytics Illustration" class="wa-img" />
+    <div class="wa-overlay-box">
+      <h2>Web Analytics</h2>
+      <p>
+        Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore.
+      </p>
+      <small>Image from Freepik</small>
+    </div>
+  </div>
+  <div class="wa-read-btn-row">
+    <a href="#" class="wa-read-btn">READ MORE</a>
+  </div>
+  <!-- Direct Involvement Section (from screenshot) -->
+  <div class="direct-involve-section">
+    <div class="direct-involve-left">
+      <h2>
+        We are directly involved<br>
+        in the process
+      </h2>
+      <div class="di-underline"></div>
+    </div>
+    <div class="direct-involve-right">
+      <p class="di-small">
+        Nibh tortor id aliquet lectus. Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper. In hac habitasse platea dictumst quisque.
+      </p>
+      <p>
+        Non quam lacus suspendisse faucibus interdum. Tempor nec feugiat nisl pretium. Mi in nulla posuere sollicitudin aliquam ultrices. Quisque egestas diam in arcu cursus euismod quis. Libero volutpat sed cras ornare arcu dui vivamus arcu.
+      </p>
+      <a href="#" class="di-learn-btn">LEARN MORE</a>
+    </div>
+  </div>
+  <section class="contact-section">
+  <div class="contact-container">
+    <h2>Get in Touch!</h2>
+    <p>We align leaders around a shared purpose and strategic story that catalyzes their business and brand to take action.</p>
+
+    <div class="contact-cards">
+      <!-- Address -->
+      <div class="contact-card">
+        <div class="icon">📍</div>
+        <h4>Address:</h4>
+        <p>121 Rock Street, 21 Avenue,<br>New York, NY 92103-9000</p>
+      </div>
+
+      <!-- Email -->
+      <div class="contact-card">
+        <div class="icon">✉</div>
+        <h4>Email:</h4>
+        <p><a href="mailto:hello@company.com">hello@company.com</a><br>
+           <a href="mailto:support@company.com">support@company.com</a>
+        </p>
+      </div>
+
+      <!-- Phone -->
+      <div class="contact-card">
+        <div class="icon">📞</div>
+        <h4>Call us:</h4>
+        <p>(1 234) 567-891<br>(1 234) 987-654</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <p>Sample text. Click to select the text box. Click again or double click to start editing the text.</p>
+  <p>Website Templates created with <a href="https://www.websitebuilder.com" target="_blank">Website Builder Software</a>.</p>
+</footer>
+
+</body>
+</html>

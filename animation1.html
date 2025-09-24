@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Animation</title>
+        <style>
+            .box1{
+                width:100px;
+                height:100px;
+                background-color: black;
+                left:0px;
+                position: relative;
+                animation:anime 3s infinite ease;
+            }
+            .box2{
+                width:100px;
+                height:100px;
+                background-color: rgb(85, 180, 41);
+                left:0px;
+                position: relative;
+                animation:anime 3s 1 ease-in; 
+            }
+            @keyframes anime{
+                0%{
+                    background-color: rgb(255, 241, 176);
+                    left:0px;
+                    animation:anime 3s infinite ease;
+                }
+                50%{
+                    background-color: aqua;
+                    left:20px;
+                    /* animation:anime 3s infinite ease-in; */
+                }
+                100%{
+                    background-color: blue;
+                    left:400px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <!-- <div class="box3"></div> -->
+    </body>
+</html>

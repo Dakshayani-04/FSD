@@ -1,0 +1,79 @@
+.body{
+    justify-content: center;
+    align-items: center;
+    height:100svh;
+}
+.card{
+    width:400px;
+    height:200px;
+    border:2px solid black;
+    border-radius: 15%;
+    position:absolute;
+    background-image: url("./TH\(1\).png");
+}
+.card_left{
+    background-image: url("./23A91A1211(2).png");
+     width:120px;
+    height:130px;
+    border-radius:25%;
+    left:10px;
+    position:absolute;
+    top:10px;
+    object-fit: contain;
+}
+.card_right{
+    flex:2;
+    padding:20px;
+}
+.name{
+    font-size: 31px;
+    font-weight: bold;
+    position:absolute;
+    top:10px;
+    left:145px;
+    font-style: italic;
+}
+
+.title{
+    font-size: 26px;
+    font-weight: bold;
+    position:absolute;
+    font-style: italic;
+    top:40px;
+    left:135px;
+    padding:10px;
+}
+.contact-info{
+    font-size:23px;
+    font-weight:bold ;
+    position:absolute;
+    font-style: normal;
+    top:120px;
+    left:145px;
+}
+.contact-info::before{
+
+}
+    
+.email{
+    font-size:23px;
+    font-weight: bold;
+    position: absolute;
+    top:140px;
+    left:125px;
+    padding:20px;
+}
+.address{
+    font-size:25px;
+    font-weight: bold;
+    position:absolute;
+    top:200px;
+    padding:10px;
+    left:130px;
+}
+.heading{
+    font-size:30px;
+    position:absolute;
+    top:150px;
+
+}

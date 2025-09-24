@@ -1,0 +1,6 @@
+.text-shadow{
+    text-shadow: 2px 5px red;
+}
+h1{
+    text-shadow: 2px 6px 4px rgb(223, 151, 17,0.1);
+}

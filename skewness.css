@@ -1,0 +1,13 @@
+body{
+    display:flex;
+    justify-content: center;
+}
+.demo{
+    width:200px;
+    height:200px;
+    background-color: red;
+    /* transform:skewX(135deg); */
+    /* transform:skewY(deg); */
+    transform:skew(45deg,44deg);
+
+}

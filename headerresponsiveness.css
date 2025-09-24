@@ -1,0 +1,87 @@
+/* Desktop Header Styles */
+header {
+  background-color: white;
+  padding: 20px 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  width: 200px;
+  height: 66.9px;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  margin-left: 40px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  justify-content: left;
+  flex: 1;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: color 0.3s ease;
+}
+
+.menu li a:hover {
+  color: green;
+}
+
+.login-btn a {
+  background-color: green;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Mobile Menu Hidden by Default */
+.parent {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.child2 {
+  display: none;
+  flex-direction: column;
+  background: #f4f4f4;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.submenu {
+  padding: 10px;
+  font-weight: bold;
+}
+
+.child1:hover + .child2 {
+  display: flex;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .nav-container {
+    display: none;
+  }
+
+  .parent {
+    display: flex;
+  }
+}

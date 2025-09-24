@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flipkart - Explore Plus</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+        .header {
+            background: #fff;
+            display: flex;
+            align-items: center;
+            padding: 15px 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+        }
+        .logo {
+            font-size: 1.7em;
+            font-weight: bold;
+            color: #2874f0;
+            margin-right: 12px;
+        }
+        .explore-plus {
+            font-size: 0.85em;
+            color: #ffc200;
+            margin-left: 2px;
+        }
+        .search-bar {
+            flex: 1;
+            margin: 0 20px;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 9px 15px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            font-size: 1em;
+        }
+        .header-icons {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+        .header-icons span {
+            font-size: 1em;
+            color: #333;
+            cursor: pointer;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+            background: #f5f5f5;
+        }
+        .section {
+            background: #fff;
+            border-radius: 8px;
+            padding: 22px 18px 22px 18px;
+            flex: 1;
+            min-width: 320px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .section h2 {
+            font-size: 1.18em;
+            margin: 0 0 18px 0;
+            font-weight: bold;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+        .product-card {
+            background: #fafafa;
+            border: 1px solid #eee;
+            border-radius: 7px;
+            width: 120px;
+            padding: 14px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .product-card img {
+            width: 60px;
+            height: 80px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+        .product-card .title {
+            font-size: 0.98em;
+            margin-bottom: 4px;
+            color: #222;
+        }
+        .product-card .offer {
+            font-size: 0.92em;
+            color: #388e3c;
+            font-weight: bold;
+        }
+        .product-card .special {
+            color: #1976d2;
+        }
+        .product-card .top-seller {
+            color: #ff5722;
+        }
+        .right-banner {
+            background: #f7f2ea;
+            border-radius: 8px;
+            padding: 36px 24px;
+            flex: 0.8;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-width: 300px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            position: relative;
+        }
+        .right-banner h2 {
+            color: #2d4739;
+            font-size: 1.45em;
+            margin-bottom: 10px;
+        }
+        .right-banner p {
+            color: #6b6b6b;
+            margin-bottom: 18px;
+            font-size: 1em;
+        }
+        .shop-btn {
+            background: #2d4739;
+            color: #fff;
+            padding: 11px 28px;
+            border: none;
+            border-radius: 4px;
+            font-size: 1em;
+            cursor: pointer;
+            font-weight: bold;
+            margin-bottom: 28px;
+        }
+        .banner-img {
+            width: 180px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+        .banner-img .person {
+            width: 75px;
+            height: 180px;
+            background: #e0e0e0;
+            border-radius: 11px;
+            display: inline-block;
+            position: relative;
+        }
+        .banner-img .person.female {
+            background: linear-gradient(to bottom, #f3f3f3 60%, #b3d1c6 100%);
+        }
+        .banner-img .person.male {
+            background: linear-gradient(to bottom, #f3f3f3 60%, #b9cbe0 100%);
+        }
+        .banner-img .shirt {
+            position: absolute;
+            top: 55px;
+            left: 12px;
+            width: 50px;
+            height: 35px;
+            background: #e8e8e8;
+            border-radius: 10px 10px 20px 20px;
+        }
+        .banner-img .shirt.male {
+            background: #fff;
+        }
+        .banner-img .jeans {
+            position: absolute;
+            top: 90px;
+            left: 12px;
+            width: 50px;
+            height: 70px;
+            background: #b0c4de;
+            border-radius: 10px 10px 15px 15px;
+        }
+        .banner-img .jeans.female {
+            background: #b2d8c6;
+        }
+        @media (max-width: 1100px) {
+            .container {
+                flex-direction: column;
+                padding: 16px;
+            }
+            .right-banner {
+                margin-top: 20px;
+            }
+        }
+        @media (max-width: 700px) {
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 10px 10px;
+            }
+            .search-bar {
+                width: 100%;
+                margin: 10px 0;
+            }
+            .container {
+                flex-direction: column;
+                padding: 8px;
+            }
+            .section, .right-banner {
+                min-width: unset;
+                padding: 12px 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <span class="logo">Flipkart
+        </span>
+        <span class="explore-plus">Explore Plus</span>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for Products, Brands and More">
+        </div>
+        <div class="header-icons">
+            <span>👤Login</span>
+            <span>🛒 Cart</span>
+            <span>🏪 Become a Seller</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="section">
+            <h2>Hair & Skin Care for Monsoon</h2>
+            <div class="products">
+                <div class="product-card">
+                    <img src="f-facewash.png" alt="Face Wash">
+                    <div class="title">Face Wash</div>
+                    <div class="offer">Min. 50% Off</div>
+                </div>
+                <div class="product-card">
+                    <img src="" alt="Hair Serum">
+                    <div class="title">Hair Serum</div>
+                    <div class="offer">Min. 50% Off</div>
+                </div>
+                <div class="product-card">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/hair-clip/2/g/1/-original-imagq4ebwqzpgw6y.jpeg" alt="Hair Claw">
+                    <div class="title">Hair Claw</div>
+                    <div class="top-seller">Top Sellers</div>
+                </div>
+                <div class="product-card">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/kjkbv680-0/soap/9/2/7/300-bathing-bar-6x50g-fiama-original-imafz4h9y5h8r3tu.jpeg" alt="Bath Soap">
+                    <div class="title">Bath Soap</div>
+                    <div class="offer">Min. 50% Off</div>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>Fashion's Top Deals</h2>
+            <div class="products">
+                <div class="product-card">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/slipper-flip-flop/i/g/3/-original-imagq4ebwqzpgw6y.jpeg" alt="Men's Slippers">
+                    <div class="title">Men's Slippers & Flip Flops</div>
+                    <div class="offer">Min. 70% Off</div>
+                </div>
+                <div class="product-card">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/t-shirt/4/1/i/l-tttshirt-blk-tripr-original-imagq4ebwqzpgw6y.jpeg" alt="Men's T-shirts">
+                    <div class="title">Men's T-shirts</div>
+                    <div class="offer">Min. 50% Off</div>
+                </div>
+                <div class="product-card">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/shirt/x/4/6/l-casualshirt-maroon-tripr-original-imagq4ebwqzpgw6y.jpeg" alt="Casual Shirts">
+                    <div class="title">Casual Shirts</div>
+                    <div class="special">Special offer</div>
+                </div>
+                <div class="product-card">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/sari/x/4/6/l-saree-green-tripr-original-imagq4ebwqzpgw6y.jpeg" alt="Women's Sarees">
+                    <div class="title">Women's Sarees</div>
+                    <div class="special">Special offer</div>
+                </div>
+            </div>
+        </div>
+        <div class="right-banner">
+            <h2>Shop your fashion Needs</h2>
+            <p>with Latest & Trendy Choices</p>
+            <button class="shop-btn">Shop Now</button>
+            <div class="banner-img">
+                <div class="person female">
+                    <div class="shirt"></div>
+                    <div class="jeans female"></div>
+                </div>
+                <div class="person male">
+                    <div class="shirt male"></div>
+                    <div class="jeans"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rubik's Cube</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100svh;
+            perspective: 1000px;
+            margin: 0;
+            background: black;
+        }
+
+        .rubics {
+            width: 200px;
+            height: 200px;
+            transform-style: preserve-3d;
+            animation: myanimation 5s infinite linear;
+        }
+
+        .cube {
+            width: 200px;
+            height: 200px;
+            position: relative;
+            transform-style: preserve-3d;
+        }
+
+        @keyframes myanimation {
+            100% {
+                transform: rotateX(360deg) rotateY(360deg);
+            }
+        }
+
+        .cube .face {
+            width: 200px;
+            height: 200px;
+            position: absolute;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            gap: 2px;
+            padding: 2px;
+            box-sizing: border-box;
+        }
+
+        .face div {
+            background-color: white;
+            border: 1px solid black;
+        }
+
+        .left {
+            background-color: greenyellow;
+            transform: rotateY(90deg) translateZ(100px);
+        }
+
+        .right {
+            background-color: lightblue;
+            transform: rotateY(90deg) translateZ(-100px);
+        }
+
+        .top {
+            background-color: red;
+            transform: rotateX(90deg) translateZ(100px);
+        }
+
+        .bottom {
+            background-color: blue;
+            transform: rotateX(90deg) translateZ(-100px);
+        }
+
+        .front {
+            background-color: yellow;
+            transform: translateZ(100px);
+        }
+
+        .back {
+            background-color: orange;
+            transform: translateZ(-100px);
+        }
+    </style>
+</head>
+<body>
+    <div class="rubics">
+        <div class="cube">
+            <div class="face left">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+            </div>
+            <div class="face right">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+            </div>
+            <div class="face top">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+            </div>
+            <div class="face bottom">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+            </div>
+            <div class="face front">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+            </div>
+            <div class="face back">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

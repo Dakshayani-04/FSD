@@ -1,0 +1,6 @@
+.first{
+    width:350px;
+    height:350px;
+    background-image: conic-gradient(at 50% 50%, red,green,black,yellow);
+    border-radius: 50%;
+}

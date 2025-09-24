@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rubik's Cube</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100svh;
+      perspective: 1000px;
+      margin: 0;
+      background: black;
+    }
+
+    .rubics {
+      width: 200px;
+      height: 200px;
+      transform-style: preserve-3d;
+      animation: spin 5s infinite linear;
+    }
+
+    @keyframes spin {
+      100% {
+        transform: rotateX(360deg) rotateY(360deg);
+      }
+    }
+
+    .cube {
+      width: 200px;
+      height: 200px;
+      position: relative;
+      transform-style: preserve-3d;
+    }
+
+    .face {
+      width: 200px;
+      height: 200px;
+      position: absolute;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      gap: 2px;
+      padding: 2px;
+      box-sizing: border-box;
+    }
+
+    .face div {
+      background-color: white;
+      border: 1px solid black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 18px;
+    }
+
+    /* Realistic colors */
+    .left {
+      transform: rotateY(90deg) translateZ(100px);
+    }
+
+    .right {
+      transform: rotateY(-90deg) translateZ(100px);
+    }
+
+    .top {
+      transform: rotateX(90deg) translateZ(100px);
+    }
+
+    .bottom {
+      transform: rotateX(-90deg) translateZ(100px);
+    }
+
+    .front {
+      transform: translateZ(100px);
+    }
+
+    .back {
+      transform: rotateY(180deg) translateZ(100px);
+    }
+
+    /* Assigning each face realistic color */
+    .front div { background-color: red; }
+    .back div { background-color: orange; }
+    .top div { background-color: white; }
+    .bottom div { background-color: yellow; }
+    .left div { background-color: blue; }
+    .right div { background-color: green; }
+
+    /* Emoji in center cell */
+    .face div:nth-child(5)::after {
+      content: '🧩';
+    }
+  </style>
+</head>
+<body>
+  <div class="rubics">
+    <div class="cube">
+      <div class="face left">
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+      </div>
+      <div class="face right">
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+      </div>
+      <div class="face top">
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+      </div>
+      <div class="face bottom">
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+      </div>
+      <div class="face front">
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+      </div>
+      <div class="face back">
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

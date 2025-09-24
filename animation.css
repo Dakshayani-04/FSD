@@ -1,0 +1,60 @@
+.demo{
+    width:150px;
+    height:150px;
+    background-color: rgb(0, 255, 42);
+    /* animation-name: Myanimation; 
+    animation-duration: 4s;
+    animation-iteration-count: 2;
+    /* animation-timing-function: linear;
+    animation-timing-function: ease-in;
+    animation-delay: 0.5s;
+    animation-direction: alternate; */
+    animation: Myanimation 3s ease-in 1s 10s alternate;
+    position: relative;
+}
+/* .demo1{
+    width:150px;
+    height:150px;
+    background-color: rgb(0, 247, 255);
+    animation-name: Myanimation; 
+    animation-duration: 4s;
+    animation-iteration-count: 2;
+    /* animation-timing-function: linear; 
+    animation-timing-function: ease-out;
+    position: relative;
+} */
+
+
+
+  @keyframes Myanimation{
+    /* from{
+        background-color: aqua; 
+       left:0px;
+       border-radius: 0px;
+
+    }
+    to{
+       background-color: blueviolet;
+       left:400px;
+       border-radius:75px ; 
+    }*/
+    /* 0%{
+        background-color: black;
+    }
+    20%{
+        background-color: brown;
+    }
+    60%
+    {
+        background-color: blueviolet;
+    }
+    100%{
+        background-color: rgb(0, 255, 34);
+    } */
+     0%{
+        left:0px;
+     }
+     100%{
+        left:500px;
+     }
+} 

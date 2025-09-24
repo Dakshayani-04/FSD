@@ -1,0 +1,32 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f3f0e5;
+  margin: 0;
+}
+
+.outer {
+  width: 200px;
+  height: 200px;
+  background: yellowgreen;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.inner-circle {
+  width: 80px;
+  height: 80px;
+  background: lightblue;
+  border-radius: 50%;
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 2px solid #333;
+}

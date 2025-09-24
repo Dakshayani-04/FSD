@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title></title>
+        <style>
+            .child{
+                width:100px;
+                height:2000px;
+            }
+        </style>
+    </head>
+    <script>
+        // console.log(window)
+        // window.onfocus=console.log("HAI");
+        // window.onblur=alert("moved")
+        function fun(){
+            // alert("moved out of it");
+            alert("loading");
+            // console.log("loading")
+        }
+    </script>
+    <body onfocus="fun()">
+       <div class="child"></div>
+    </body>
+</html>

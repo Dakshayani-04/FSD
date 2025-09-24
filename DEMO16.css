@@ -1,0 +1,11 @@
+h1{
+    text-shadow: 2px 5px aqua;
+}
+.mother{
+    text-align:left;
+    direction:rtl;
+    text-decoration:underline  solid blueviolet;
+    text-transform: capitalize;
+    word-spacing: 20px;
+    line-height: 20px;
+}

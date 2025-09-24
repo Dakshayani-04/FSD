@@ -1,0 +1,14 @@
+.first{
+    width:350px;
+    height:350px;
+    /* background-image: linear-gradient(red ,black); */
+    /* background-image: linear-gradient(to top ,red,violet); */
+    /* background-image: linear-gradient(to bottom ,red,violet); */
+    /* background-image: linear-gradient(to left ,red,violet); */
+    /* background-image: linear-gradient(to right ,red,violet); */
+    background-image: linear-gradient(to top left,red,violet);
+background-image: linear-gradient(to top right ,red,violet);
+
+background-image: linear-gradient(to bottom left ,red,violet);
+background-image: linear-gradient(to bottom right,red,violet);
+}

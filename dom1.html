@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title></title>
+        <style>
+            .img{
+                width:350px;
+                height:350px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <img src="people.jpg" class="img-1">
+        <button onclick="fun()">Click Here</button>
+        <script>
+            function fun(){
+            document.getElementsByTagName("img")[0].src="http://127.0.0.1:5500/p-photo1.png"
+            }
+
+        </script>
+    </body>
+</html>

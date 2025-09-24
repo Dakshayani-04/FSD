@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1500px;
+  overflow: hidden;
+}
+
+.room {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  transform-style: preserve-3d;
+  transform: translateZ(-50vh) rotateX(0deg);
+}
+
+.wall {
+  position: absolute;
+  background: white;
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.08);
+}
+
+/* Back Wall */
+.wall.back {
+  width: 100vw;
+  height: 100vh;
+  transform: translateZ(-50vw);
+}
+
+/* Left Wall */
+.wall.left {
+  width: 100vw;
+  height: 100vh;
+  transform: rotateY(90deg) translateZ(50vw);
+  transform-origin: left;
+  background: linear-gradient(to right, #eaeaea, #ffffff);
+}
+
+/* Right Wall */
+.wall.right {
+  width: 100vw;
+  height: 100vh;
+  transform: rotateY(-90deg) translateZ(50vw);
+  transform-origin: right;
+  background: linear-gradient(to left, #eaeaea, #ffffff);
+}
+
+/* Floor */
+.wall.floor {
+  width: 100vw;
+  height: 100vw;
+  transform: rotateX(90deg) translateZ(50vh);
+  transform-origin: bottom;
+  background: linear-gradient(to top, #f0f0f0, #ffffff);
+}
+
+/* Ceiling */
+.wall.ceiling {
+  width: 100vw;
+  height: 100vw;
+  transform: rotateX(-90deg) translateZ(50vh);
+  transform-origin: top;
+  background: linear-gradient(to bottom, #f0f0f0, #ffffff);
+}

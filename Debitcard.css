@@ -1,0 +1,71 @@
+.card{
+    width:400px;
+    height:250px;
+    border: 4px solid rgba(0, 0, 0, 0.082);
+    border-radius:5%;
+    background-color:rgba(6, 8, 14, 0.534);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.082);
+    padding:20px;
+    background-image:radial-gradient(black,rgb(3, 3, 85));
+}
+.logo{
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+.chip{
+    width:50px;
+    height:50px;
+    background-image: url(./chip.jpg);
+    background-size:cover;
+}
+.wifi{
+    width:50px;
+    height:50px;
+    background-image:url(./debitcard.png);
+    background-size: cover;
+    float:right;
+    left:325px;
+    top: 60px;
+    position:absolute
+}
+.card_no{
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin:15px 0;
+}
+.date{
+    font-size:20px ;
+    word-spacing: 1px;
+    margin:15px 0;
+}
+.cardholder{
+    font-size:20px ;
+    word-spacing: 2px;
+    margin:15px 0;
+}
+.debit{
+    font-size: 20px;
+    font-weight: bold;
+    margin:-150px 300px;
+}
+.circle1{
+    position:absolute;
+   width:90px;
+   height:85px;
+   border-radius: 50%;
+   top:200px;
+   left:287px;
+   background-color: red;
+   opacity:0.8;
+}
+.circle2{
+    position: absolute;
+    width:90px;
+    height:85px;
+    border-radius: 50%;
+    background-color: yellow;
+    top:200px;
+    left:345px;
+    opacity: 0.8;
+}

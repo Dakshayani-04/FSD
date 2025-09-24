@@ -1,0 +1,14 @@
+/* rgb */
+.para{
+    color:rgb(255,0,0);
+}
+/* rgba */
+.para{
+    color:rgba(255,0,0,0.5);
+}
+.para1{
+    color:rgba(255,0,0,0.1);
+}
+.para2{
+    color:rgba(255,0,0,0.3);
+}

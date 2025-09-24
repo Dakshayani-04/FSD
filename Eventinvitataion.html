@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>One Stop Event Planner</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header, nav, section, footer { padding: 20px; }
+    nav a { margin: 10px; text-decoration: none; color: #fff; background: #333; padding: 8px 12px; border-radius: 4px; }
+    nav { background: #444; text-align: center; }
+    .hero { background: 'c:\Users\hp\Pictures\Screenshots\.jpeg'center/cover no-repeat; color: white; padding: 100px 20px; text-align: center; }
+    .btn { padding: 10px 20px; margin: 10px; border: none; border-radius: 5px; background: orange; color: white; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>One Stop Event Management</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#events">Events</a>
+    <a href="#blogs">Blogs</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#speaker">Speaker</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>One Stop Event Planner</h2>
+    <p>Every Event Sounds Different</p>
+    <button class="btn">About Us</button>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We specialize in planning unique events...</p>
+  </section>
+
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <table border="1" cellpadding="10">
+      <tr><th>Event</th><th>Date</th><th>Location</th></tr>
+      <tr><td>Wedding Expo</td><td>June 20, 2025</td><td>New Delhi</td></tr>
+    </table>
+  </section>
+
+  <section id="blogs">
+    <h2>Latest Blogs</h2>
+    <ul>
+      <li>How to Plan a Perfect Event</li>
+      <li>Top 10 Wedding Trends in 2025</li>
+    </ul>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <img src="gallery1.jpg" width="200">
+    <img src="gallery2.jpg" width="200">
+  </section>
+
+  <section id="speaker">
+    <h2>Guest Speakers</h2>
+    <p>Meet our expert panel for upcoming conferences.</p>
+    <audio controls>
+      <source src="speaker-intro.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <label>Name: <input type="text" name="name"></label><br><br>
+      <label>Email: <input type="email" name="email"></label><br><br>
+      <label>Message:<br><textarea rows="4" cols="50"></textarea></label><br><br>
+      <label>OPTIONS:<br><ul>
+        <li>Birthday</li>
+        <li>Marriage</li>
+          </ul></label>
+      <input type="submit" value="Send">
+    </form>
+  </section>
+
+  <footer>
+    <p >&copy; © 2025 One stop Event Management. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

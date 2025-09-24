@@ -1,0 +1,113 @@
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header section */
+header {
+    background-color: #f8f8f8;
+    padding: 10px 20px;
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo styling */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    display: block;
+}
+
+/* Dropdown styling */
+.nav-links .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #f8f8f8;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    min-width: 150px;
+}
+
+.nav-links .dropdown-content li {
+    width: 100%;
+}
+
+.nav-links .dropdown-content a {
+    padding: 10px;
+    display: block;
+}
+
+.nav-links li:hover .dropdown-content {
+    display: block;
+}
+
+/* Profile section */
+.profile {
+    position: relative;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Profile dropdown */
+.profile-options {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #f8f8f8;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    top: 100%;
+}
+
+.profile:hover .profile-options {
+    display: block;
+}
+
+.profile-options li {
+    padding: 10px;
+}
+
+.profile-options a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+/* Change cursor to pointer for interactive elements */
+.nav-links a, .profile img, .profile-options a {
+    cursor: pointer;
+}
+/* Highlight menu options when clicked */
+.nav-links a:active, .profile-options a:active {
+    background-color: #ddd; /* Light gray highlight */
+    color: #000; /* Darker text for emphasis */
+}

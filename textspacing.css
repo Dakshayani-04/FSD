@@ -1,0 +1,11 @@
+.para4{
+    /* letter-spacing: 4px; */
+    letter-spacing: 15px;
+}
+.para5{
+    word-spacing: 15px;
+    color:blueviolet;
+}
+.para6{
+    line-height:20px
+}

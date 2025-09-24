@@ -1,0 +1,25 @@
+.parent1{
+    width:100%;
+    height:300px;
+    background-color: aqua;
+}
+.parent2{
+    width:100%;
+    height:300px;
+    background-color: rgb(54, 212, 89);
+}
+.child{
+    width:100px;
+    height:100px;
+    background-color: beige;
+    position:relative;
+    top:60px;
+    /* top:-60px; */
+    left:200px;
+    /* left:-50px; */
+}
+.parent3{
+    width:100%;
+    height:300px;
+    background-color: rgb(194, 224, 25);
+}

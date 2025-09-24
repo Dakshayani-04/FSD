@@ -1,0 +1,128 @@
+<html>
+    <head>
+       <meta name="viewport" content="width=device-width" intial-scale="1.0">
+       <style>
+         *{
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: 'Segoe UI', sans-serif;
+           }
+  
+         body {
+          background: #e6eaec;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background-color: #fff;
+        }
+    
+        .nav-links a {
+            margin: 0 50px;
+            text-decoration: none;
+            font-weight: bolder;
+            color: #000;
+            font-size: 18px;
+        }
+         .logo {
+           height: 60px;
+        } 
+       .logout-btn {
+          background-color: #008037;
+          color: white;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 6px;
+          cursor: pointer;
+        }
+        .hero {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 60px;
+          position: relative;
+        }
+  
+         .hero-text h1 {
+         font-size: 48px;
+         line-height: 1.3;
+         }
+  
+        .green {
+          color: #008037;
+        }
+  
+         .yellow {
+          color: #ffb700;
+         }
+  
+         .hero-image {
+         position: relative;
+         }
+          .info-box {
+            position: absolute;
+            bottom: 60px;
+            left: 760px;
+            background-color: white;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+         .info-box p {
+            margin: 0;
+            font-size: 14px;
+           }
+
+           .info-box h3 {
+            margin: 5px 0;
+            font-size: 18px;
+            color: #00a651;
+        }
+        @media (min-width:375px) and  (max-width:1023px){
+            .nav-links{
+                display:none;
+            }
+        }
+       </style>
+    </head>
+    <body>
+        <div class="navbar">
+            <img src="thublogo.png" class="logo" alt="logo">
+                <nav class="nav-links">
+                <a href="#"> my maya</a>
+                <a href="#">owl code</a>
+                <a href="#">apt logic</a>
+                <a href="#">Content</a>
+            </nav>
+            <button class="logout-btn">logout</button>
+        </div>
+         <section class="hero">
+          <div class="hero-text">
+          <!-- <h1>
+            <span class="green">TRAINED</span><br>
+            <span class="green">BY</span> <span class="yellow">US</span><br>
+            <span class="green">RECOGNIZED</span><br>
+            <span class="green">BY THE</span> <span class="yellow">WORLD</span>
+        </h1> -->
+        <img src ="banner-title.png" alt="banner">
+       </div>
+       <!-- <div class="hero-image">
+         <img src="thub-girl-1.png" alt="Students"> -->
+        <div class="info-box">
+        <p>Since 2016</p>
+        <img src="" alt="TH Logo" class="small-logo">
+        <p><span class="pink">60+</span> Tech Coaches</p>
+         <div class="info-box">
+                <p>Since 2016</p>
+                <h3>TECHNICAL HUB</h3>
+                <p>60+ Tech Coaches</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    </body>
+</html>

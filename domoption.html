@@ -1,0 +1,69 @@
+<html>
+    <head>
+        <title></title>
+        <style>
+            .mobile-options{
+                width:200px;
+                height:100svh;
+                /* background-color: aqua; */
+                display:flex;
+                flex-direction: column;
+                align-items: end;
+                font-size: 28px;
+                /* border-bottom:10px; */
+                position:absolute;
+                left:0px;
+                top:0px;
+                border:2px solid black;
+                background-color: white;
+                
+            }
+            .mobile-options div{
+                background-color: rgba(187, 186, 186, 0);
+                border-radius: 10px;
+                width:100%;
+                border-bottom: 3px solid black;
+            }
+            .mobile-options div:hover{
+                background-color: grey;
+                border-radius: 10px;
+                text-align: center;
+            }
+            span{
+                color:black;
+                font-size: 45px;
+                padding-right:6px;
+            }
+            .menu{
+                 font-size: 38px;
+                 /* position:absolute;
+                 left:-200px; */
+            }
+            .C{
+                width:100%;
+                /* border-bottom: 3px solid black; */
+                padding:10px 0px;
+            } 
+        </style>
+    </head>
+    <body>
+        <div class="menu" onclick="O()">&#9776;</div>
+        <div class="mobile-options">
+            <span onclick="Close()">&times;</span>
+            <div class="C">Home</div>
+            <div class="C">About</div>
+            <div class="C">Contact</div>
+            <div class="C">Pricing</div>
+            <div class="C">Services</div>
+        </div>
+        <script>
+            function Close(){
+                document.getElementsByClassName("mobile-options")[0].style="left:-200px";
+            }
+            function O(){
+                document.getElementsByClassName("mobile-options")[0].style="left:0px";
+
+            }
+        </script>
+    </body>
+</html>

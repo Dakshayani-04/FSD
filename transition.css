@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.demo{
+    width:100px;
+    height: 100px;
+    transition:background-color 2s ease-in-out 1s;
+    border: 1px solid aquamarine;
+
+}
+.demo:hover{
+    background-color: black;
+}

@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <tittle>
+
+        </tittle>
+        <style>
+            body{
+                align-items: center;
+                justify-content: center;
+                display:flex;
+            }
+            .box{
+                width:200px;
+                height:200px;
+                background-color:aqua;
+                position:relative;
+            }
+            .buttons{
+                display:flex;
+                justify-content: center;
+                align-items: center;
+                position:absolute;
+            }
+            .button{
+                margin:3px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box"></div>
+        <div class="buttons">
+        <button onclick="t()">top</button>
+        <button onclick="b()">bottom</button>
+        <button onclick="l()">left</button>
+        <button onclick="r()">right</button>
+        </div>
+        <script>
+            function t(){
+                document.getElementsByClassName("box")[0].style="bottom:100px;"
+            }
+            function b(){
+                document.getElementsByClassName("box")[0].style="top:100px"
+            }
+            function l(){
+                document.getElementsByClassName("box")[0].style="right:100px"
+            }
+            function r(){
+                document.getElementsByClassName("box")[0].style="left:100px"
+            }
+        </script>
+    </body>
+</html>

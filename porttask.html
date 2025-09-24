@@ -1,0 +1,149 @@
+<html>
+    <head>
+        <title>Figma wensite-portfolio</title>
+        <style>
+            body{
+                background-color: white;
+                height:100svh;
+                margin:0;
+                padding:0;
+                font-family: 'poppins',sans-serif;
+                color:black;
+            }
+            header{
+                display:flex;
+                align-items: center;
+                justify-content: space-between;
+                padding:20px  50px;
+                background-color: white;
+                top:0;
+                position: sticky;
+                z-index:1000;
+                /* box-shadow: 0 2px 4px black; */
+            }
+            .logo img{
+                width:50px;
+            }
+            nav a{
+                margin:0 15px;
+                color:black;
+                font-weight: 500;
+                position: relative;
+                text-decoration: none;
+            }
+            nav a.active.nav a:hover{
+                color:rgb(243, 243, 55);
+            }
+            nav a.active::after{
+                content: "";
+                position:absolute;
+                width:100%;
+                height:2px;
+                background-color: yellow;
+                bottom:-4px;
+                left:0px;
+            }
+            .hero {
+              display: flex;
+              justify-content : space-between;
+              align-items: center;
+              padding: 60px 50px;
+              flex-wrap: wrap;
+            }
+            .herotext{
+                flex: 1 1 45%;
+                max-width: 600px;
+
+            }
+            .herotext h1{
+                font-size: 36px;
+                margin-bottom: 20px;
+            }
+            .herotext h1 span{
+                color:orange;
+            }
+            .herotex p{
+                font-size: 14px;
+                color:grey;
+                line-height: 1.6;
+                margin-bottom:30px;
+            }
+             .hero-text button {
+               background-color: #f7b400;
+               color: white;
+               padding: 12px 24px;
+               border: none;
+               border-radius: 6px;
+               cursor: pointer;
+               font-weight: bold;
+            }
+
+            .hero-text button:hover {
+               background-color: #e0a800;
+            }
+             .hero-image {
+              flex: 1 1 45%;
+              display: flex;
+              justify-content: center;
+            }
+
+            .hero-image img {
+               max-width: 100%;
+               height: auto;
+            }
+             @media screen and (max-width: 768px) {
+                header {
+                  flex-direction: column;
+                  align-items: flex-start;
+                }
+
+                nav {
+                  margin-top: 10px;
+                  justify-content: flex-start;
+                  flex-wrap: wrap;
+                }
+
+                .hero {
+                  flex-direction: column-reverse;
+                  text-align: center;
+                }
+                 .hero-text, .hero-image {
+                  flex: 1 1 100%;
+                }
+
+                .hero-text {
+                   padding-top: 20px;
+                }
+            }
+
+
+        </style>
+    </head>
+    <body>
+    <header>
+        <div class="homepage">
+            <img src="p-logo.png" class="logo" alt="logo">
+        </div>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Skills</a>
+            <a href="#">Education</a>
+            <a href="#">Projects</a>
+            <a href="#">Recommendations</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+        <section   class="hero">
+            <div class="herotext">
+                <h1>I'm Rayan Alrdard<br><span>Front-end</span>Developer</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam volutpat feugiat placerat. Nulla rutrum semper sed suspendisse nunc lectus.</p>
+                <button>Hire Me -></button>
+            </div>
+            <div class="hero-image">
+                <img src="p-photo1.png" alt="photo">
+            </div>
+        </section>  
+        
+    
+    </body>
+</html>

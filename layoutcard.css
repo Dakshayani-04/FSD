@@ -1,0 +1,19 @@
+.ticket{
+    width:800px;
+    height:250px;
+    background-color: rgb(198, 43, 230);
+    border-radius:0%;
+    box-shadow:0 0 20px blueviolet;
+}
+.left{
+    background: linear-gradient(to right,#4b0082,#2c3e50);
+    color:white;
+    padding: 20px;
+    position:relative;
+}  
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    background: #5e60ce;
+    
+}
